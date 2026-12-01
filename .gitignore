@@ -26,7 +26,7 @@
 /public/hot
 
 # Symbolic link storage
-/public/storage
+#/public/storage
 
 # Laravel runtime
 /storage/*.key
